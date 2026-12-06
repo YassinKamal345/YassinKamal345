@@ -5,7 +5,11 @@
   <a href="https://portfolio-sand-eight-20.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/🌐_Visit_my_portfolio-39ff14?style=for-the-badge&logoColor=black" />
   </a>
+  <a href="https://portfolio-sand-eight-20.vercel.app/writeups/nosub.html" target="_blank">
+    <img src="https://img.shields.io/badge/📝_Read_the_NoSub_writeup-22d3ee?style=for-the-badge&logoColor=black" />
+  </a>
 </p>
+<p align="center"><sub>💻 Psst… open the terminal on my portfolio and type <code>hack</code></sub></p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/bf992f16-e111-460d-bb73-1e36ad446c58" width="80%"/>
@@ -95,10 +99,10 @@
 ## 🚀 Projects
 
 ### 📦 <a href="https://github.com/YassinKamal345/nosub-infra">NoSub — ASIX final project</a>
-Self-hosted infrastructure with no subscriptions: a mini-PC "box" for customers (AdGuard, apps, WireGuard VPN) and an HQ lab on Proxmox with OPNsense (6 VLANs), PostgreSQL, Gitea, Prometheus and Grafana — all deployed with Ansible and rebuildable in minutes.
+Self-hosted infrastructure with no subscriptions: a mini-PC "box" for customers (AdGuard, apps, WireGuard VPN) and an HQ lab on Proxmox with OPNsense (6 VLANs), PostgreSQL, Gitea, Prometheus and Grafana — all deployed with **25 Ansible roles**; the whole HQ **rebuilds from scratch in 11 minutes**. Includes off-site encrypted backups, an own CA, TOTP and disaster drills · 📝 <a href="https://portfolio-sand-eight-20.vercel.app/writeups/nosub.html">read the writeup</a>
 
 ### 🌐 <a href="https://portfolio-sand-eight-20.vercel.app">Portfolio</a>
-Bilingual (EN/ES) personal portfolio built from scratch with HTML, CSS and JavaScript · <a href="https://github.com/YassinKamal345/portfolio">repo</a>
+Bilingual (EN/ES) portfolio built from scratch with HTML, CSS and JavaScript: live network background, an interactive terminal with a hacking mini-game, and case-study writeups · <a href="https://github.com/YassinKamal345/portfolio">repo</a>
 
 ### 🧠 <a href="https://yassinkamal345.github.io/ccna1-quiz/">CCNA 1 Practice Exam</a>
 Interactive quiz to prepare the CCNA 1 (ITN v7) exam: 200+ original questions across all 17 modules, random 20-question batches with score, per-module breakdown and explained answers, plus a built-in calculator with binary/hex view for subnetting · <a href="https://github.com/YassinKamal345/ccna1-quiz">repo</a>
