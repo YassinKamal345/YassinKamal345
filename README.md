@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/badge/📝_Read_the_NoSub_writeup-22d3ee?style=for-the-badge&logoColor=black" />
   </a>
 </p>
-<p align="center"><sub>💻 Psst… open the terminal on my portfolio and type <code>hack</code></sub></p>
+<p align="center"><sub>💻 Psst… open the terminal on my portfolio and type <code>hack</code> · 📄 <a href="https://portfolio-sand-eight-20.vercel.app/cv/Yassin_Kamal_CV_EN.pdf">Download my CV</a></sub></p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/bf992f16-e111-460d-bb73-1e36ad446c58" width="80%"/>
@@ -40,7 +40,7 @@
 🎓 Final-year <b>ASIX</b> (Systems Administration) student in Barcelona<br>
 💼 <b>IT Support Intern</b> @ Ukio<br>
 🎯 Goal: becoming a <b>penetration tester</b><br>
-📜 <b>Google Cybersecurity</b> certified · next up: <b>CompTIA Security+</b><br>
+📜 <b>Google Cybersecurity</b> certified (<a href="https://www.credly.com/badges/a8880bc6-70a6-4389-b61d-5d77b82eb0c3/public_url">verify on Credly</a>) · next up: <b>CompTIA Security+</b><br>
 ⚡ Fun fact: got into hacking after getting kicked off WiFi while gaming
 
 </td>
