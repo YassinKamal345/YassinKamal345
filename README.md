@@ -9,7 +9,12 @@
     <img src="https://img.shields.io/badge/📝_Read_the_NoSub_writeup-22d3ee?style=for-the-badge&logoColor=black" />
   </a>
 </p>
-<p align="center"><sub>💻 Psst… open the terminal on my portfolio and type <code>hack</code> · 📄 <a href="https://portfolio-sand-eight-20.vercel.app/cv/Yassin_Kamal_CV_EN.pdf">Download my CV</a></sub></p>
+<p align="center">
+  <a href="https://portfolio-sand-eight-20.vercel.app" target="_blank">
+    <img src="https://portfolio-sand-eight-20.vercel.app/img/hack-demo.gif" alt="Hacking mini-game in my portfolio's terminal" width="420"/>
+  </a>
+</p>
+<p align="center"><sub>💻 Psst… open the terminal on my portfolio and type <code>hack</code> · ▶ <a href="https://portfolio-sand-eight-20.vercel.app/video/demo.mp4">Watch the 80-second demo</a> · 📄 <a href="https://portfolio-sand-eight-20.vercel.app/cv/Yassin_Kamal_CV_EN.pdf">Download my CV</a></sub></p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/bf992f16-e111-460d-bb73-1e36ad446c58" width="80%"/>
