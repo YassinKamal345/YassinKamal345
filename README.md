@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bf992f16-e111-460d-bb73-1e36ad446c58" width="80%"/>
+</p>
+
 <h1 align="center">Hi, I'm Yassin 👋</h1>
 
 <p align="center">
