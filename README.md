@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-sand-eight-20.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://yassin-kamal.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/yassin-kamal-simo/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://cv-html-css-five.vercel.app"><img src="https://img.shields.io/badge/CV-3FB950?style=for-the-badge&logo=readdotcv&logoColor=white"></a>
 </p>
@@ -21,8 +21,8 @@
 
 | Project | What it is | Links |
 |---------|-----------|-------|
-| **NoSub — infrastructure as code** | A whole fictional company's infra built & automated with **25 Ansible roles**: segmentation, VPN, own CA, monitoring, off-site backups and disaster drills. My ASIX final project. | [Repo](https://github.com/YassinKamal345/nosub-infra) · [Write-up](https://portfolio-sand-eight-20.vercel.app/writeups/nosub.html) |
-| **Raikko — security review of my own store** | A Laravel 12 e-commerce app I built, then **pentested**: 6 findings reproduced live with **Burp Suite** on a Docker build, all fixes merged — a full before/after. | [Repo](https://github.com/YassinKamal345/Raikko-Laravel) · [Write-up](https://portfolio-sand-eight-20.vercel.app/writeups/raikko.html) |
+| **NoSub — infrastructure as code** | A whole fictional company's infra built & automated with **25 Ansible roles**: segmentation, VPN, own CA, monitoring, off-site backups and disaster drills. My ASIX final project. | [Repo](https://github.com/YassinKamal345/nosub-infra) · [Write-up](https://yassin-kamal.vercel.app/writeups/nosub.html) |
+| **Raikko — security review of my own store** | A Laravel 12 e-commerce app I built, then **pentested**: 6 findings reproduced live with **Burp Suite** on a Docker build, all fixes merged — a full before/after. | [Repo](https://github.com/YassinKamal345/Raikko-Laravel) · [Write-up](https://yassin-kamal.vercel.app/writeups/raikko.html) |
 
 ### 🛠️ Security & IT tools
 
